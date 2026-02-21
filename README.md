@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 📌 Digital Banking Fraud Detection & Simulation Engine
 
 ## 🚀 Project Overview
@@ -179,3 +180,6 @@ Kafka-based transaction streaming
 OTP & Authentication module
 
 Daily transaction limit monitoring
+=======
+# Bank-fraud-detection
+>>>>>>> a85f258d400c8e570d61ed716a46b90889ad3fc5
